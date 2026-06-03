@@ -75,13 +75,13 @@
 }
 
 .team-telecom .stack-section__label {
-  background-color: #e30511;
+  background-color: #11415f;
   color: #ffffff;
   padding: var(--space-1) var(--space-3);
 }
 
 .team-telecom .stack-section__text {
-  color: #000000;
+  color: #2c3843;
 }
 
 /* ── Responsive ───────────────────────────────────────────── */
